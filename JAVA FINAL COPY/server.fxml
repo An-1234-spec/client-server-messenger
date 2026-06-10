@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ServerController">
+
+    <TextArea fx:id="textArea"
+              prefWidth="300"
+              prefHeight="350"
+              editable="false"
+              wrapText="true" />
+
+    <HBox spacing="5">
+        <TextField fx:id="textField"
+                   prefWidth="220" />
+        <Button text="Send"
+                onAction="#send" />
+    </HBox>
+
+</VBox>
